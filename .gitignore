@@ -2,3 +2,5 @@
 venv/
 .venv/
 data/
+__pycache__/
+strong_workouts*.csv

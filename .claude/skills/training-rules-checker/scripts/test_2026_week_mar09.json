@@ -1,0 +1,268 @@
+{
+ "source": "Strong log 2026-03-09 to 2026-03-15",
+ "days": {
+  "Mon": {
+   "off": false,
+   "optional": false,
+   "tennis": false,
+   "exercises": [
+    [
+     "Bench Press (Dumbbell)",
+     2,
+     {}
+    ],
+    [
+     "Lat Pulldown - Close Grip",
+     2,
+     {}
+    ],
+    [
+     "Seated Wide-Grip Row (Cable)",
+     2,
+     {}
+    ],
+    [
+     "Seated Cable Fly (Low to High)",
+     1,
+     {}
+    ],
+    [
+     "Triceps Pushdown (Cable - Straight Bar)",
+     2,
+     {}
+    ],
+    [
+     "Concentration Curl (Dumbbell)",
+     2,
+     {}
+    ],
+    [
+     "Lateral Raise (Cable)",
+     1,
+     {}
+    ]
+   ]
+  },
+  "Tue": {
+   "off": false,
+   "optional": false,
+   "tennis": false,
+   "exercises": [
+    [
+     "Bulgarian Split Squat",
+     2,
+     {}
+    ],
+    [
+     "Kickstand RDL",
+     2,
+     {}
+    ],
+    [
+     "Leg Extension (Machine)",
+     1,
+     {}
+    ],
+    [
+     "Seated Leg Curl (Machine)",
+     2,
+     {}
+    ],
+    [
+     "Hip Abductor (Machine)",
+     1,
+     {}
+    ],
+    [
+     "Hip Adductor (Machine)",
+     1,
+     {}
+    ],
+    [
+     "Calf Press on Seated Leg Press",
+     1,
+     {}
+    ],
+    [
+     "Weighted Crunch",
+     1,
+     {}
+    ]
+   ]
+  },
+  "Wed": {
+   "off": false,
+   "optional": false,
+   "tennis": false,
+   "exercises": [
+    [
+     "Incline Iso-Lateral Chest Press (Machine)",
+     2,
+     {}
+    ],
+    [
+     "Bayesian Cable Curl",
+     2,
+     {}
+    ],
+    [
+     "Triceps Extension (Cable)",
+     2,
+     {}
+    ],
+    [
+     "Reverse Fly (Machine)",
+     2,
+     {}
+    ],
+    [
+     "Chest Press (Machine)",
+     1,
+     {}
+    ],
+    [
+     "Lateral Raise (Cable)",
+     2,
+     {}
+    ],
+    [
+     "Seated Hammer Curl",
+     2,
+     {}
+    ],
+    [
+     "Tricep Extension (Cable) Single Arm",
+     2,
+     {}
+    ]
+   ]
+  },
+  "Thu": {
+   "off": true,
+   "optional": false,
+   "tennis": false,
+   "exercises": []
+  },
+  "Fri": {
+   "off": false,
+   "optional": false,
+   "tennis": false,
+   "exercises": [
+    [
+     "Wide Pull Up",
+     3,
+     {}
+    ],
+    [
+     "Seated Row (Cable)",
+     2,
+     {}
+    ],
+    [
+     "Wide ISO-Lateral Row",
+     2,
+     {}
+    ],
+    [
+     "Preacher Curl (Dumbbell)",
+     2,
+     {}
+    ],
+    [
+     "Hammer Curl (Dumbbell)",
+     1,
+     {}
+    ],
+    [
+     "Cable Crunch",
+     2,
+     {}
+    ],
+    [
+     "Reverse Fly (Machine)",
+     2,
+     {}
+    ]
+   ]
+  },
+  "Sat": {
+   "off": false,
+   "optional": false,
+   "tennis": true,
+   "exercises": [
+    [
+     "Incline Smith Machine (Narrow Grip - 30 D)",
+     3,
+     {}
+    ],
+    [
+     "Seated Cable Fly",
+     2,
+     {}
+    ],
+    [
+     "Seated Overhead Press (Dumbbell)",
+     2,
+     {}
+    ],
+    [
+     "Tricep Extension (Cable, EZ Bar, Overhead)",
+     2,
+     {}
+    ],
+    [
+     "Lateral Raise (Cable)",
+     3,
+     {}
+    ]
+   ]
+  },
+  "Sun": {
+   "off": false,
+   "optional": false,
+   "tennis": false,
+   "exercises": [
+    [
+     "Leg Extension (Machine)",
+     2,
+     {}
+    ],
+    [
+     "Hack Squat",
+     2,
+     {}
+    ],
+    [
+     "Romanian Deadlift (Barbell)",
+     2,
+     {}
+    ],
+    [
+     "Cossack Squat",
+     1,
+     {}
+    ],
+    [
+     "Single Leg Leg Curl",
+     1,
+     {}
+    ],
+    [
+     "Cable Crunch",
+     1,
+     {}
+    ],
+    [
+     "Calf Press on Leg Press",
+     1,
+     {}
+    ],
+    [
+     "Hip Abductor (Machine)",
+     1,
+     {}
+    ]
+   ]
+  }
+ }
+}
